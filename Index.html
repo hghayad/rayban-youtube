@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YouTube for Ray-Ban</title>
+<style>
+body {
+  background: black;
+  color: white;
+  font-family: Arial;
+  text-align: center;
+  padding: 25px;
+}
+h1 { color: red; font-size: 34px; }
+input {
+  width: 90%;
+  padding: 16px;
+  font-size: 18px;
+  margin: 20px 0;
+}
+button {
+  padding: 16px 25px;
+  background: red;
+  color: white;
+  border: none;
+  font-size: 20px;
+  border-radius: 10px;
+}
+</style>
+</head>
+<body>
+<h1>YouTube</h1>
+<p>Search for your videos</p>
+<form id="search">
+<input id="query" placeholder="Search YouTube..." required>
+<br>
+<button type="submit">SEARCH</button>
+</form>
+<script>
+document.getElementById("search").onsubmit = function(e) {
+  e.preventDefault();
+  const q = document.getElementById("query").value;
+  window.location.href =
+    "https://www.youtube.com/results?search_query=" +
+    encodeURIComponent(q);
+};
+</script>
+</body>
+</html>
